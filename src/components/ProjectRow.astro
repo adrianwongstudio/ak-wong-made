@@ -81,7 +81,7 @@ const external = !d.hasCaseStudy;
     .image { aspect-ratio: 16/10; height: auto; min-height: 0; }
   }
   .image--placeholder {
-    background: linear-gradient(135deg, var(--brand) 0%, var(--brand-ink) 100%);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
     border-color: transparent;
   }
   .image--placeholder::after {
@@ -93,7 +93,7 @@ const external = !d.hasCaseStudy;
   }
   .mark {
     position: absolute; inset: auto 1.75rem 1.75rem 1.75rem;
-    color: var(--text-invert);
+    color: var(--on-dark);
     font: 800 clamp(1.6rem, 1rem + 2.2vw, 2.8rem)/1 var(--display);
     letter-spacing: -0.02em;
     z-index: 2;

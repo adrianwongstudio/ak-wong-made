@@ -49,7 +49,7 @@ const external = !d.hasCaseStudy;
         color-mix(in srgb, var(--brand) 6%, transparent) 0 8px, transparent 8px 16px);
   }
   .is-featured:not(.has-thumb) .thumb {
-    background: linear-gradient(135deg, var(--brand) 0%, var(--brand-ink) 100%);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   }
   .is-featured:not(.has-thumb) .thumb::after { display: none; }
   .thumb--photo { background: var(--surface); }
@@ -61,7 +61,7 @@ const external = !d.hasCaseStudy;
   }
   .thumb-mark {
     position: absolute; inset: auto 1.25rem 1.25rem 1.25rem;
-    color: var(--text-invert);
+    color: var(--on-dark);
     font: 800 1.4rem/1 var(--display);
     letter-spacing: -0.02em;
     display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;

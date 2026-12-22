@@ -68,8 +68,8 @@ h1, h2, h3, h4 { color: var(--text-heading); }
   box-shadow: inset 0 0 0 1.5px var(--text);
 }
 .btn-outline:hover { background: var(--text); color: var(--bg); }
-.btn-emphasis { background: var(--emphasis); color: var(--text-heading); }
-.btn-emphasis:hover { background: color-mix(in srgb, var(--emphasis) 85%, black); color: var(--text-invert); }
+.btn-emphasis { background: var(--emphasis); color: var(--ink); }
+.btn-emphasis:hover { background: color-mix(in srgb, var(--emphasis) 85%, black); color: var(--on-dark); }
 
 /* In-prose links get underlines, no border-bottom */
 .prose a { text-decoration: underline; border: none; }

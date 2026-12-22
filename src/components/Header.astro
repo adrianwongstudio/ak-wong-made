@@ -42,12 +42,12 @@ const items = [
     display: flex; align-items: center; gap: 1.6rem;
     font: 500 var(--step--1)/1 var(--body);
   }
-  nav.site a {
+  nav.site a:not(.btn) {
     color: var(--text);
     border: none;
     padding: 0.4rem 0;
   }
-  nav.site a:hover { color: var(--brand); }
+  nav.site a:not(.btn):hover { color: var(--brand); }
   nav.site a.current {
     border-bottom: 1.5px solid var(--brand);
     color: var(--brand);
