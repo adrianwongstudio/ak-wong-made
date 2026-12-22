@@ -20,7 +20,7 @@ const { pageNum, all, perPage } = Astro.props;
 const page = paginate(all, perPage, pageNum);
 ---
 <Base title={`Blog — page ${pageNum} — AK Wong Made`} current="blog">
-  <section class="wrap" style="padding: calc(var(--stack) * 0.9) 0 var(--stack);">
+  <section class="wrap" style="padding-block: calc(var(--stack) * 0.9) var(--stack);">
     <div class="mono-label">Blog &mdash; page {pageNum}</div>
     <h1>Notes, essays, work-in-progress.</h1>
     <div class="layout">

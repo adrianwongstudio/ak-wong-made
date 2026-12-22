@@ -70,7 +70,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
 </Base>
 
 <style>
-  .hero { padding: calc(var(--stack) * 1.1) 0 var(--stack); }
+  .hero { padding-block: calc(var(--stack) * 1.1) var(--stack); }
   .hero h1 {
     font: 800 var(--step-3)/0.98 var(--display);
     color: var(--brand);
@@ -103,7 +103,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
   }
   @media (max-width: 820px) { .service-grid { grid-template-columns: 1fr; } }
 
-  .featured { padding: var(--stack) 0; }
+  .featured { padding-block: var(--stack); }
   .featured .head {
     display: flex; align-items: baseline; justify-content: space-between;
     gap: 2rem; margin-bottom: 2.5rem;
