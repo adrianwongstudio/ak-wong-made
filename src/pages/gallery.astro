@@ -72,7 +72,7 @@ const filterOptions = ['All', ...uniqueServices];
 </Base>
 
 <style>
-  h1 { font: 700 var(--step-2)/1.05 var(--display); color: var(--text); letter-spacing: -0.02em; margin: 0 0 2rem; }
+  h1 { font: 700 var(--step-2)/1.05 var(--display); color: var(--text-heading); letter-spacing: -0.02em; margin: 0 0 2rem; }
   .grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -91,7 +91,7 @@ const filterOptions = ['All', ...uniqueServices];
     padding: 0.25rem 0.5rem;
     font: 500 0.65rem/1 var(--mono);
     color: var(--text-invert);
-    background: rgba(11, 36, 120, 0.85);
+    background: color-mix(in srgb, var(--brand-ink) 85%, transparent);
     letter-spacing: 0.12em; text-transform: uppercase;
     border-radius: var(--radius-sm);
   }

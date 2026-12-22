@@ -1,29 +1,34 @@
 :root {
-  /* Palette */
-  --egyptian:       #1034A6;
-  --egyptian-ink:   #0B2478;
-  --gold:           #D4A017;
-  --gold-ink:       #A87F12;
-  --coral:          #E63946;
-  --coral-ink:      #C42A38;
-  --ivory:          #F5F0E6;
-  --ivory-2:        #EDE6D6;
-  --charcoal:       #2B2B2B;
-  --charcoal-mute:  #6B6B6B;
-  --rule:           #D9D0BC;
+  /* Brand */
+  --color-primary:       #1034A6;  /* Egyptian Blue */
+  --color-primary-hover: #0B2475;  /* Deep Cobalt */
+  --color-primary-tint:  #EEF2FF;  /* Soft Ice Tint */
+  --color-accent:        #D97706;  /* Warm Ochre Accent */
+
+  /* Backgrounds */
+  --bg-canvas:  #F8FAFC;  /* Cool Alabaster */
+  --bg-surface: #FFFFFF;  /* Card White */
+  --bg-dark:    #091534;  /* Midnight Navy */
+
+  /* Text and borders */
+  --text-heading:  #0F172A;  /* Deep Ink */
+  --text-body:     #334155;  /* Cool Charcoal */
+  --text-muted:    #64748B;  /* Slate Gray */
+  --border-subtle: #CBD5E1;  /* Light Mist */
 
   /* Semantic aliases */
-  --bg:          var(--ivory);
-  --surface:     var(--ivory-2);
-  --text:        var(--charcoal);
-  --text-mute:   var(--charcoal-mute);
-  --brand:       var(--egyptian);
-  --brand-ink:   var(--egyptian-ink);
-  --accent:      var(--coral);
-  --emphasis:    var(--gold);
-  --line:        var(--rule);
-  --bg-invert:   var(--egyptian);
-  --text-invert: var(--ivory);
+  --bg:          var(--bg-canvas);
+  --surface:     var(--bg-surface);
+  --text:        var(--text-body);
+  --text-mute:   var(--text-muted);
+  --brand:       var(--color-primary);
+  --brand-ink:   var(--color-primary-hover);
+  --brand-tint:  var(--color-primary-tint);
+  --accent:      var(--color-accent);
+  --emphasis:    var(--color-accent);
+  --line:        var(--border-subtle);
+  --bg-invert:   var(--color-primary);
+  --text-invert: var(--bg-canvas);
 
   /* Type families */
   --display: "Bricolage Grotesque", system-ui, sans-serif;

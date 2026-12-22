@@ -77,7 +77,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
     letter-spacing: -0.025em;
     margin: 0 0 1.5rem; max-width: 15ch;
   }
-  .hero h1 em { font-style: normal; color: var(--text); }
+  .hero h1 em { font-style: normal; color: var(--text-heading); }
   .hero .lead {
     font-size: var(--step-1); max-width: 42ch;
     line-height: 1.45; margin: 0 0 2.5rem;
@@ -110,7 +110,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
   }
   .featured h2 {
     font: 700 var(--step-2)/1.05 var(--display);
-    color: var(--text);
+    color: var(--text-heading);
     letter-spacing: -0.02em; margin: 0;
   }
   .featured .grid {
@@ -145,7 +145,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
   .band .attr span { color: var(--accent); }
 
   .cta {
-    background: var(--text); color: var(--text-invert);
+    background: var(--bg-dark); color: var(--text-invert);
     padding: calc(var(--stack) * 0.9) 0;
   }
   .cta .row {
