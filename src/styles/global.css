@@ -21,7 +21,7 @@ a { color: var(--brand); text-decoration: none; border-bottom: 1px solid current
 a:hover { color: var(--brand-ink); }
 
 :focus-visible {
-  outline: 2px solid var(--brand);
+  outline: 2px solid var(--color-focus);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -31,6 +31,9 @@ a:hover { color: var(--brand-ink); }
   padding: 0.75rem 1rem; z-index: 100;
 }
 .skip:focus { left: 1rem; top: 1rem; }
+
+::selection { background: var(--color-highlight); color: var(--color-primary); }
+th { background: var(--brand-tint); color: var(--text-heading); }
 
 /* Layout wrap */
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--gutter); }
@@ -61,13 +64,10 @@ h1, h2, h3, h4 { color: var(--text-heading); }
   transition: background .15s ease, color .15s ease;
   cursor: pointer;
 }
-.btn-primary { background: var(--brand); color: var(--text-invert); }
-.btn-primary:hover { background: var(--brand-ink); }
-.btn-outline {
-  background: transparent; color: var(--text);
-  box-shadow: inset 0 0 0 1.5px var(--text);
-}
-.btn-outline:hover { background: var(--text); color: var(--bg); }
+.btn-primary { background: var(--btn); color: var(--on-dark); }
+.btn-primary:hover { background: var(--color-primary-hover); }
+.btn-outline { background: var(--brand-tint); color: var(--brand); }
+.btn-outline:hover { background: var(--badge); }
 .btn-emphasis { background: var(--emphasis); color: var(--ink); }
 .btn-emphasis:hover { background: color-mix(in srgb, var(--emphasis) 85%, black); color: var(--on-dark); }
 

@@ -9,15 +9,15 @@ const year = new Date().getFullYear();
 
 <style>
   footer.site {
-    background: var(--surface);
+    background: var(--bg-dark);
     padding: 2.5rem 0;
-    border-top: 1px solid var(--line);
     font-size: var(--step--1);
-    color: var(--text-mute);
+    color: var(--text-footer);
     margin-top: var(--stack);
   }
   footer.site .row {
     display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
   }
-  footer.site a { color: var(--text); }
+  footer.site a { color: var(--on-dark); }
+  :global(main:has(> .cta:last-child)) + footer.site { margin-top: 0; }
 </style>

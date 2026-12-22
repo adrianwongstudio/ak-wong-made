@@ -107,7 +107,7 @@ const external = !d.hasCaseStudy;
   }
   .text h2 {
     font: 800 var(--step-2)/1.02 var(--display);
-    color: var(--brand);
+    color: var(--text-heading);
     letter-spacing: -0.025em;
     margin: 0 0 1rem;
   }
@@ -119,14 +119,14 @@ const external = !d.hasCaseStudy;
     display: inline-flex; align-items: center;
     padding: 0.35rem 0.75rem;
     font: 500 var(--step--1)/1 var(--body);
-    color: var(--text);
-    background: var(--bg);
-    border: 1px solid var(--line);
+    color: var(--brand);
+    border: 1px solid transparent;
+    background: var(--badge);
     border-radius: var(--radius-pill);
     text-decoration: none;
   }
   .cat:hover {
-    background: var(--brand); color: var(--text-invert); border-color: var(--brand);
+    background: var(--btn); color: var(--on-dark); border-color: var(--brand);
   }
 
   .teaser {

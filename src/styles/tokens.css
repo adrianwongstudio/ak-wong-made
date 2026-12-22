@@ -7,10 +7,17 @@
   --color-primary-tint:  #EEF2FF;  /* Soft Ice Tint */
   --color-accent:        #D97706;  /* Warm Ochre Accent */
 
+  --color-primary-bright: #3B66F5;  /* Bright Cobalt, dark mode buttons */
+  --color-badge:          #E0E7FF;  /* Soft Indigo */
+  --color-focus:          #93C5FD;  /* Soft Sky */
+  --color-highlight:      #DBEAFE;  /* Sky Wash */
+
   /* Backgrounds */
   --bg-canvas:  #F8FAFC;  /* Cool Alabaster */
   --bg-surface: #FFFFFF;  /* Card White */
   --bg-dark:    #091534;  /* Midnight Navy */
+
+  --bg-surface-alt: #F1F5F9;  /* Soft Slate */
 
   /* Text and borders */
   --text-heading:  light-dark(#0F172A, #F8FAFC);  /* Deep Ink */
@@ -18,9 +25,12 @@
   --text-muted:    #64748B;  /* Slate Gray */
   --border-subtle: #CBD5E1;  /* Light Mist */
 
+  --text-footer:   #94A3B8;  /* Soft Gray, on dark */
+  --border-muted:  #E2E8F0;  /* Pale Slate */
+
   /* Fixed: same in light and dark */
   --on-dark: #F8FAFC;
-  --ink:     #0F172A;
+  --ink:     #091534;
 
   /* Semantic aliases: light-dark(light, dark) */
   --bg:          light-dark(var(--bg-canvas), #0B1122);
@@ -32,6 +42,10 @@
   --brand-tint:  light-dark(var(--color-primary-tint), #1C2850);
   --accent:      light-dark(var(--color-accent), #F59E0B);
   --emphasis:    var(--accent);
+  --btn:         light-dark(var(--color-primary), var(--color-primary-bright));
+  --surface-alt: light-dark(var(--bg-surface-alt), #10182E);
+  --badge:       light-dark(var(--color-badge), #1C2850);
+  --divider:     light-dark(var(--border-muted), #222C48);
   --line:        light-dark(var(--border-subtle), #2A3555);
   --text-invert: var(--bg);
 

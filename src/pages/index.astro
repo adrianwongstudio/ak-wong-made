@@ -73,11 +73,11 @@ const featured = (await getCollection('projects', p => p.data.featured))
   .hero { padding-block: calc(var(--stack) * 1.1) var(--stack); }
   .hero h1 {
     font: 800 var(--step-3)/0.98 var(--display);
-    color: var(--brand);
+    color: var(--text-heading);
     letter-spacing: -0.025em;
     margin: 0 0 1.5rem; max-width: 15ch;
   }
-  .hero h1 em { font-style: normal; color: var(--text-heading); }
+  .hero h1 em { font-style: normal; color: var(--brand); }
   .hero .lead {
     font-size: var(--step-1); max-width: 42ch;
     line-height: 1.45; margin: 0 0 2.5rem;
@@ -86,13 +86,13 @@ const featured = (await getCollection('projects', p => p.data.featured))
 
   .services {
     padding: var(--stack) 0;
-    background: var(--surface);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    background: var(--surface-alt);
+    border-top: 1px solid var(--divider);
+    border-bottom: 1px solid var(--divider);
   }
   .services h2 {
     font: 700 var(--step-2)/1.05 var(--display);
-    color: var(--brand);
+    color: var(--text-heading);
     letter-spacing: -0.02em;
     margin: 0 0 3rem; max-width: 22ch;
   }

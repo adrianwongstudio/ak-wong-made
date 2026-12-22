@@ -35,7 +35,7 @@ const entries = await getCollection('life');
   .page-hero { padding-block: calc(var(--stack) * 0.9) calc(var(--stack) * 0.5); }
   .page-hero h1 {
     font: 800 var(--step-3)/0.98 var(--display);
-    color: var(--brand);
+    color: var(--text-heading);
     letter-spacing: -0.025em;
     margin: 0 0 1.5rem; max-width: 14ch;
   }
@@ -46,11 +46,11 @@ const entries = await getCollection('life');
 
   .eras {
     position: sticky; top: 63px; z-index: 10;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    border-top: 1px solid var(--divider);
+    border-bottom: 1px solid var(--divider);
     padding: 0.85rem 0;
     margin-bottom: var(--stack);
   }

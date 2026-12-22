@@ -17,15 +17,15 @@ const tags = [...counts.entries()].sort((a, b) => b[1] - a[1]);
 )}
 
 <style>
-  .cloud { padding: 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .cloud { padding: 1.5rem; background: var(--surface-alt); border: 1px solid var(--line); border-radius: var(--radius); }
   .list { display: flex; gap: 0.4rem; flex-wrap: wrap; }
   .tag {
     display: inline-flex; align-items: center; gap: 0.35rem;
     padding: 0.35rem 0.65rem;
     font: 500 var(--step--1)/1 var(--body);
-    color: var(--text);
-    background: var(--bg);
-    border: 1px solid var(--line);
+    color: var(--brand);
+    border: 1px solid transparent;
+    background: var(--badge);
     border-radius: var(--radius-pill);
     text-decoration: none;
   }
