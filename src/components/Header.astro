@@ -21,9 +21,26 @@ const items = [
         <a href={i.href} class={current === i.key ? 'current' : ''}>{i.label}</a>
       ))}
       <a href="/contact/" class="btn btn-emphasis">Contact &rarr;</a>
+      <button type="button" class="theme-toggle" aria-label="Toggle light or dark mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+        </svg>
+      </button>
     </nav>
   </div>
 </header>
+
+<script>
+  const root = document.documentElement;
+  const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  document.querySelector('.theme-toggle')!.addEventListener('click', () => {
+    const current = root.style.colorScheme || (systemDark.matches ? 'dark' : 'light');
+    const next = current === 'dark' ? 'light' : 'dark';
+    root.style.colorScheme = next;
+    localStorage.setItem('theme', next);
+  });
+</script>
 
 <style>
   header.site {
@@ -53,6 +70,12 @@ const items = [
     color: var(--brand);
   }
   nav.site .btn-emphasis { padding: 0.7rem 1.25rem; gap: 0.55rem; }
+  .theme-toggle {
+    display: inline-flex; padding: 0.4rem;
+    background: none; border: none; cursor: pointer;
+    color: var(--text);
+  }
+  .theme-toggle:hover { color: var(--brand); }
   @media (max-width: 640px) {
     nav.site { gap: 1rem; }
     nav.site a:not(.btn) { display: none; }
