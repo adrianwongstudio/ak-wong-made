@@ -14,7 +14,11 @@ const items = [
 <header class="site">
   <div class="wrap row">
     <a href="/" class="brand">
-      <img src="/logo.png" alt="AK Wong Made" width="48" height="48" />
+      <img src="/logo.png" alt="" width="48" height="48" />
+      <span>
+        <span class="name">A. K. WONG MADE</span>
+        <span class="tagline">Applications, Analytics, Automation</span>
+      </span>
     </a>
     <nav class="site" aria-label="Primary">
       {items.map(i => (
@@ -51,12 +55,24 @@ const items = [
     border-bottom: 1px solid var(--divider);
   }
   header.site .row {
-    display: flex; align-items: center; justify-content: space-between;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 0.75rem 1.5rem;
     padding-block: 1.1rem;
   }
-  .brand { border: none; padding: 0; }
+  .brand {
+    display: flex; align-items: center; gap: 0.75rem;
+    border: none; padding: 0;
+  }
+  .brand span span { display: block; }
+  .brand .name { font: 700 1.25rem/1.2 var(--body); color: var(--brand); }
+  .brand .tagline {
+    font: 500 0.7rem/1.4 var(--body);
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent);
+  }
   nav.site {
     display: flex; align-items: center; gap: 1.6rem;
+    margin-left: auto;
     font: 500 var(--step--1)/1 var(--body);
   }
   nav.site a:not(.btn) {
@@ -79,5 +95,9 @@ const items = [
   @media (max-width: 640px) {
     nav.site { gap: 1rem; }
     nav.site a:not(.btn) { display: none; }
+    .brand { gap: 0.6rem; }
+    .brand img { width: 40px; height: 40px; }
+    .brand .name { font-size: 1.1rem; }
+    .brand .tagline { font-size: 0.6rem; letter-spacing: 0.03em; }
   }
 </style>
