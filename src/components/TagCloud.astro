@@ -7,7 +7,6 @@ const tags = [...counts.entries()].sort((a, b) => b[1] - a[1]);
 ---
 {tags.length > 0 && (
   <aside class="cloud">
-    <div class="mono-label" style="margin: 0 0 1rem;">Tags</div>
     <div class="list">
       {tags.map(([t, n]) => (
         <a href={`/blog/tag/${t}/`} class="tag">{t} <span>{n}</span></a>

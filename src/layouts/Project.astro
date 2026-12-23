@@ -13,7 +13,6 @@ const renderMd = (s: string) => marked.parse(s) as string;
 <Base title={`${d.title} — AK Wong Made`} description={`${d.client} · ${d.year}`} current="work">
   <article class="case">
     <div class="wrap head">
-      <div class="mono-label">Case study &mdash; {d.year}</div>
       <h1>{d.title}</h1>
       <p class="teaser">{d.teaser}</p>
       <div class="meta">

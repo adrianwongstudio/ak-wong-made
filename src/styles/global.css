@@ -41,19 +41,6 @@ th { background: var(--brand-tint); color: var(--text-heading); }
 
 h1, h2, h3, h4 { color: var(--text-heading); }
 
-/* Section mono label with leading rule */
-.mono-label {
-  font: 500 var(--step--1)/1 var(--mono);
-  color: var(--accent);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  display: inline-flex; align-items: center; gap: 0.6rem;
-  margin-bottom: 1.5rem;
-}
-.mono-label::before {
-  content: ""; width: 1.6rem; height: 1px; background: var(--accent);
-}
-
 /* Buttons */
 .btn {
   display: inline-flex; align-items: center; gap: 0.5rem;

@@ -20,7 +20,6 @@ const { tag, posts } = Astro.props;
 ---
 <Base title={`Tag: ${tag} — AK Wong Made`} current="blog">
   <section class="wrap" style="padding-block: calc(var(--stack) * 0.9) var(--stack);">
-    <div class="mono-label">Tag &mdash; {tag}</div>
     <h1>Posts tagged &ldquo;{tag}&rdquo;</h1>
     {posts.map(p => <PostCard post={p} />)}
     <p style="margin-top: var(--stack);"><a href="/blog/">&larr; All posts</a></p>

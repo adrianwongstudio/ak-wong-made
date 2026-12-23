@@ -1,6 +1,5 @@
 ---
 import Base from './Base.astro';
-import { eraFor } from '../data/eras';
 import type { CollectionEntry } from 'astro:content';
 interface Props { entry: CollectionEntry<'life'>; }
 const { entry } = Astro.props;
@@ -9,7 +8,6 @@ const marked = (await import('marked')).marked;
 ---
 <Base title={`${d.title} — AK Wong Made`} current="life">
   <article class="life wrap wrap--narrow">
-    <div class="mono-label">{d.era ?? eraFor(d.year)} &mdash; {d.year}</div>
     <h1>{d.title}</h1>
     {d.blocks.length > 0 ? d.blocks.map(b => (
       <section class="block">

@@ -12,7 +12,6 @@ const featured = (await getCollection('projects', p => p.data.featured))
 <Base title="AK Wong Made — studio for automation, websites, and web apps" current="home">
 
   <section class="hero wrap">
-    <div class="mono-label">A studio, quietly shipping</div>
     <h1>Automation, <em>websites,</em> and web apps for small businesses.</h1>
     <p class="lead">
       One-person studio. I help small teams cut manual work, launch clean marketing sites,
@@ -26,7 +25,6 @@ const featured = (await getCollection('projects', p => p.data.featured))
 
   <section class="services">
     <div class="wrap">
-      <div class="mono-label">Services</div>
       <h2>Three lines of work. Sharpened over years of client engagements.</h2>
       <div class="service-grid">
         {services.map(s => <ServiceCard service={s} />)}
@@ -37,7 +35,6 @@ const featured = (await getCollection('projects', p => p.data.featured))
   <section class="featured wrap">
     <div class="head">
       <div>
-        <div class="mono-label">Featured work</div>
         <h2>Selected projects.</h2>
       </div>
       <a href="/work/">See all &rarr;</a>
@@ -51,7 +48,6 @@ const featured = (await getCollection('projects', p => p.data.featured))
 
   <section class="band">
     <div class="wrap">
-      <div class="mono-label" style="color: var(--accent);">A note from a client</div>
       <p class="quote">Adrian took a mess of spreadsheets and turned it into a system I actually understand.</p>
       <div class="attr"><span>&mdash;</span> Sifu Wong &nbsp;·&nbsp; Shaolin Hung Gar Kung Fu</div>
     </div>
