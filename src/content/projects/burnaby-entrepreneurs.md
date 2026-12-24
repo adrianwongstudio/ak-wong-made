@@ -45,12 +45,17 @@ blocks:
       club is back. Fewer people turn up to an empty room.
 
   - chapterTitle: For members
-    image: /media/burnaby-entrepreneurs/roll-call.jpg
-    caption: Role sign-up for the next four Wednesdays
+    image: /media/burnaby-entrepreneurs/sign-in.jpg
+    caption: The member sign-in page
     body: >
       Members sign in with an emailed code, Google, GitHub or a passkey, so there's no new
-      password to remember. They see which roles are open and claim one in a click, without
-      asking an officer.
+      password to remember.
+
+  - image: /media/burnaby-entrepreneurs/roll-call.jpg
+    caption: Take a role in the coming weeks
+    body: >
+      Members see which roles are open for the next four Wednesdays and claim one in a click,
+      without asking an officer.
 
   - image: /media/burnaby-entrepreneurs/roll-call-names.jpg
     caption: Who has which role (last names blurred)
