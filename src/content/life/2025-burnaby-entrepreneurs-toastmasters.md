@@ -1,7 +1,7 @@
 ---
 title: Burnaby Entrepreneurs Toastmasters
 year: 2025
-era: Startup Life
+era: Startups
 type: milestone
 category: volunteer
 order: 3
