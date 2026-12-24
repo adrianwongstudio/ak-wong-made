@@ -2,7 +2,7 @@
 title: Toastmaster Distinguished Club Program Dashboard
 year: 2026
 client: Toastmaster District 21
-services: [Performance Dashboard, Website]
+category: Data Analytics
 stack: [Astro, TypeScript, GitHub Pages]
 liveUrl: https://adrianwongstudio.github.io/d21-dcp/
 repoUrl: https://github.com/adrianwongstudio/d21-dcp

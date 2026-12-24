@@ -9,7 +9,7 @@ const external = !d.hasCaseStudy;
 ---
 <article
   class="row"
-  data-project-services={d.services.join('|')}
+  data-project-category={d.category}
 >
   <a href={href} rel={external ? 'noopener' : undefined} class="image-link">
     {d.thumb ? (
@@ -26,9 +26,7 @@ const external = !d.hasCaseStudy;
     <div class="client">Client &mdash; {d.client}</div>
     <h2><a href={href} rel={external ? 'noopener' : undefined}>{d.title}</a></h2>
     <div class="cats">
-      {d.services.map(s => (
-        <a href={`/work/?type=${encodeURIComponent(s)}`} class="cat">{s}</a>
-      ))}
+      <a href={`/work/?type=${encodeURIComponent(d.category)}`} class="cat">{d.category}</a>
     </div>
     <p class="teaser">{d.teaser}</p>
     <p class="more">

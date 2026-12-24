@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { categories } from './data/categories';
 
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
@@ -7,7 +8,7 @@ const projects = defineCollection({
     title: z.string(),
     year: z.number(),
     client: z.string(),
-    services: z.array(z.string()).min(1),
+    category: z.enum(categories),
     stack: z.array(z.string()),
     teaser: z.string().max(400).describe('2-3 sentence problem/approach summary shown on the /work/ index'),
     blocks: z.array(z.object({
