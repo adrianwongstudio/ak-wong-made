@@ -13,7 +13,7 @@ The Toastmasters page is redone afterwards.
 3. For members: sign-in, role sign-up, personal progress, printable agendas.
 4. Each screenshot's text states the ease and benefit.
 
-Screenshots blur members' last names and email addresses.
+Screenshots blur members' last names and email addresses. The role sign-up and club progress shots use made-up names and data.
 
 ## Approaches
 - Reuse the existing case study layout (picked): same look as Toastmasters, content only.

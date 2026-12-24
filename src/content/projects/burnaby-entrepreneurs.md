@@ -52,20 +52,42 @@ blocks:
       password to remember.
 
   - image: /media/burnaby-entrepreneurs/roll-call.jpg
-    caption: Take a role in the coming weeks
+    caption: Role sign-up, shown with sample names
     body: >
       Members see which roles are open for the next four Wednesdays and claim one in a click,
-      without asking an officer.
+      without asking an officer. Taken roles show a name, so everyone can see what still needs
+      filling, and the printed agenda is redrawn when roles change.
 
-  - image: /media/burnaby-entrepreneurs/roll-call-names.jpg
-    caption: Who has which role (last names blurred)
-    body: >
-      Taken roles show the member's name, and a speech shows its project. Everyone can see
-      what still needs filling, and the printed agenda is redrawn when roles change.
-
-  - image: /media/burnaby-entrepreneurs/progress.jpg
+  - chapterTitle: Member progress
+    image: /media/burnaby-entrepreneurs/progress.jpg
     caption: A member's own progress
     body: >
-      Speeches on record, meetings with a role this year and the current Pathways path are
-      on one screen. Members pick their next project from a list.
+      Each member sees their speeches on record, how many meetings they've had a role in this
+      year and the Pathways path they're working through. They choose their next project from
+      a list, and it sets the length of their speech slot on the printed agenda.
+
+  - image: /media/burnaby-entrepreneurs/speech-history.jpg
+    caption: Speech history (sample evaluator names)
+    body: >
+      Every speech is listed with its date, project, title and evaluator. Members no longer
+      need to piece their history together from old agendas.
+
+  - image: /media/burnaby-entrepreneurs/meeting-roles.jpg
+    caption: Roles held this year
+    body: >
+      Roles are counted with their dates, and the ones not yet tried are highlighted, so it's
+      easy to pick what to sign up for next. A meeting-by-meeting view shows the gaps.
+
+  - chapterTitle: Club progress
+    image: /media/burnaby-entrepreneurs/club-goals.jpg
+    caption: The Distinguished Club Program goals
+    body: >
+      The ten club goals are on one screen: how many are met, what each still needs and the
+      next deadline. Officers can compare earlier years without building a report.
+
+  - image: /media/burnaby-entrepreneurs/club-members.jpg
+    caption: Every member at a glance (sample data)
+    body: >
+      Officers see who is due for a speech and who hasn't been on an agenda in a while, and
+      can keep a note on each member. The list can be searched or downloaded as a spreadsheet.
 ---
