@@ -28,12 +28,13 @@ content:
       - { name: title,        label: Title,                type: string, required: true }
       - { name: year,         label: Year,                 type: number, required: true }
       - { name: client,       label: Client,               type: string, required: true }
-      - name: services
-        label: Services
-        type: string
-        list: true
+      - name: category
+        label: Category
+        type: select
         required: true
-        description: "One tag per service line. Existing values so far — Automation, Website, Web App. Feel free to add new ones (Branding, Consulting, etc.) — they'll show up as filter chips on /work/ automatically."
+        options:
+          values: ['Web Application', 'Data Analytics', 'Workflow Automation', 'Other']
+        description: "Pick the closest one. Shown on the project and used as a filter on /work/."
       - { name: stack,        label: Stack (tags),         type: string, list: true }
       - { name: teaser,       label: Teaser,               type: text,   required: true, description: "2-3 sentence problem/approach summary. Shown on the /work/ index." }
       - { name: liveUrl,      label: Live URL,             type: string }

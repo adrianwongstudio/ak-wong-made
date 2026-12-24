@@ -3,14 +3,14 @@ import Base from '../../layouts/Base.astro';
 import ProjectRow from '../../components/ProjectRow.astro';
 import FilterChips from '../../components/FilterChips.astro';
 import { getCollection } from 'astro:content';
+import { categories } from '../../data/categories';
 
 const allProjects = (await getCollection('projects'))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 
-// Derive chips from actual project data — new services in the CMS
-// automatically show up as filters without a code change.
-const uniqueServices = [...new Set(allProjects.flatMap(p => p.data.services))].sort();
-const filterOptions = ['All', ...uniqueServices];
+// Only offer categories that have a project, so no filter leads to an empty list.
+const usedCategories = categories.filter(c => allProjects.some(p => p.data.category === c));
+const filterOptions = ['All', ...usedCategories];
 ---
 <Base title="Work — AK Wong Made" current="work">
   <section class="wrap" style="padding-block: calc(var(--stack) * 0.9) var(--stack);">
@@ -39,11 +39,10 @@ const filterOptions = ['All', ...uniqueServices];
         });
 
         // Filter rows
-        const rows = document.querySelectorAll('[data-project-services]');
+        const rows = document.querySelectorAll('[data-project-category]');
         let visible = 0;
         rows.forEach((row) => {
-          const services = (row.getAttribute('data-project-services') || '').split('|');
-          const show = !type || services.includes(type);
+          const show = !type || row.getAttribute('data-project-category') === type;
           row.hidden = !show;
           if (show) visible++;
         });

@@ -24,7 +24,7 @@ const external = !d.hasCaseStudy;
     )}
   </a>
   <div class="tags">
-    {d.services.map(s => <span class="tag">{s}</span>)}
+    <span class="tag">{d.category}</span>
     {d.stack.slice(0, 2).map(s => <span class="tag">{s}</span>)}
   </div>
   <h3><a href={href} rel={external ? 'noopener' : undefined}>{d.title}</a></h3>

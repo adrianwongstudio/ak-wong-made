@@ -2,7 +2,7 @@
 title: Shaolin Hung Gar Kung Fu
 year: 2025
 client: Shaolin Hung Gar Kung Fu (Vancouver)
-services: [Website]
+category: Web Application
 stack: [Eleventy, Decap CMS, Cloudflare Workers, Google Apps Script, GitHub Pages]
 liveUrl: https://shaolinhunggarkungfu.com
 featured: true

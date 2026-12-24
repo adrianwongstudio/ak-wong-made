@@ -2,7 +2,7 @@
 title: Pausecard
 year: 2026
 client: Pausecard (own product)
-services: [Web App]
+category: Web Application
 stack: [Next.js, Supabase, Drizzle, Stripe, Cloudflare]
 featured: false
 hasCaseStudy: true

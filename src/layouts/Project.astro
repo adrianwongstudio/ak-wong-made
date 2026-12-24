@@ -18,7 +18,7 @@ const renderMd = (s: string) => marked.parse(s) as string;
       <div class="meta">
         <div><span>Client</span>{d.client}</div>
         <div><span>Stack</span>{d.stack.join(', ')}</div>
-        <div><span>Services</span>{d.services.join(', ')}</div>
+        <div><span>Category</span>{d.category}</div>
         {d.liveUrl && <div><span>Live</span><a href={d.liveUrl} rel="noopener">{new URL(d.liveUrl).host}</a></div>}
       </div>
     </div>
