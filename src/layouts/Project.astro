@@ -10,7 +10,7 @@ const d = project.data;
 marked.setOptions({ gfm: true, breaks: false });
 const renderMd = (s: string) => marked.parse(s) as string;
 ---
-<Base title={`${d.title} — AK Wong Made`} description={`${d.client} · ${d.year}`} current="work">
+<Base title={`${d.title} — AK Wong Made`} description={`${d.client} · ${d.year}`} current="portfolio">
   <article class="case">
     <div class="wrap head">
       <h1>{d.title}</h1>
@@ -68,7 +68,7 @@ const renderMd = (s: string) => marked.parse(s) as string;
     </div>
 
     <div class="wrap wrap--narrow foot">
-      <a href="/work/">&larr; All projects</a>
+      <a href="/portfolio/">&larr; All projects</a>
     </div>
   </article>
   <Lightbox />

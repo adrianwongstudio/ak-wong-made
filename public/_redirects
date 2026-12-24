@@ -1,3 +1,11 @@
-# Old page addresses, kept working after a rename
-/work/toastmasters-d21-dcp /work/toastmasters-distinguished-status/ 301
-/work/toastmasters-d21-dcp/ /work/toastmasters-distinguished-status/ 301
+# Old page addresses, kept working after a rename. The first matching line wins.
+/work/toastmasters-d21-dcp /portfolio/toastmasters-distinguished-status/ 301
+/work/toastmasters-d21-dcp/ /portfolio/toastmasters-distinguished-status/ 301
+
+# Removed project
+/work/pausecard /portfolio/ 301
+/work/pausecard/ /portfolio/ 301
+
+# /work/ is now /portfolio/
+/work /portfolio/ 301
+/work/* /portfolio/:splat 301

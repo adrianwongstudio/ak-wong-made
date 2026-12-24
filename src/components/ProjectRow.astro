@@ -4,7 +4,7 @@ interface Props { project: CollectionEntry<'projects'>; index: number; }
 const { project, index } = Astro.props;
 const d = project.data;
 const slug = project.id.replace(/\.md$/, '');
-const href = d.hasCaseStudy ? `/work/${slug}/` : d.liveUrl!;
+const href = d.hasCaseStudy ? `/portfolio/${slug}/` : d.liveUrl!;
 const external = !d.hasCaseStudy;
 ---
 <article
@@ -26,7 +26,7 @@ const external = !d.hasCaseStudy;
     <div class="client">Client &mdash; {d.client}</div>
     <h2><a href={href} rel={external ? 'noopener' : undefined}>{d.title}</a></h2>
     <div class="cats">
-      <a href={`/work/?type=${encodeURIComponent(d.category)}`} class="cat">{d.category}</a>
+      <a href={`/portfolio/?type=${encodeURIComponent(d.category)}`} class="cat">{d.category}</a>
     </div>
     <p class="teaser">{d.teaser}</p>
     <p class="more">

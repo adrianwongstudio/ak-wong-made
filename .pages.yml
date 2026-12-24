@@ -11,7 +11,7 @@ media:
 content:
   # ─── Projects (case studies) ─────────────────────────────
   - name: projects
-    label: Work — case studies
+    label: Portfolio — case studies
     path: src/content/projects
     type: collection
     format: yaml-frontmatter
@@ -34,9 +34,9 @@ content:
         required: true
         options:
           values: ['Web Application', 'Data Analytics', 'Workflow Automation', 'Other']
-        description: "Pick the closest one. Shown on the project and used as a filter on /work/."
+        description: "Pick the closest one. Shown on the project and used as a filter on /portfolio/."
       - { name: stack,        label: Stack (tags),         type: string, list: true }
-      - { name: teaser,       label: Teaser,               type: text,   required: true, description: "2-3 sentence problem/approach summary. Shown on the /work/ index." }
+      - { name: teaser,       label: Teaser,               type: text,   required: true, description: "2-3 sentence problem/approach summary. Shown on the /portfolio/ index." }
       - { name: liveUrl,      label: Live URL,             type: string }
       - { name: repoUrl,      label: Repo URL,             type: string }
       - { name: thumb,        label: Thumbnail,            type: image }

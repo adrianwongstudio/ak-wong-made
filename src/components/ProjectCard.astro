@@ -3,7 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 interface Props { project: CollectionEntry<'projects'>; featured?: boolean; }
 const { project, featured = false } = Astro.props;
 const d = project.data;
-const href = d.hasCaseStudy ? `/work/${project.id.replace(/\.md$/, '')}/` : d.liveUrl!;
+const href = d.hasCaseStudy ? `/portfolio/${project.id.replace(/\.md$/, '')}/` : d.liveUrl!;
 const external = !d.hasCaseStudy;
 ---
 <article class:list={['project', featured && 'is-featured', d.thumb && 'has-thumb']}>

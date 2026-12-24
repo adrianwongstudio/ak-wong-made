@@ -5,7 +5,7 @@ import Lightbox from '../components/Lightbox.astro';
 import { gallery } from '../data/gallery';
 import { categories } from '../data/categories';
 
-// Same names and order as /work/, showing only categories that have an image.
+// Same names and order as /portfolio/, showing only categories that have an image.
 const usedCategories = categories.filter(c => gallery.some(g => g.services.includes(c)));
 const filterOptions = ['All', ...usedCategories];
 ---
