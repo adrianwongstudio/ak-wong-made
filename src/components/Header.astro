@@ -21,9 +21,17 @@ const items = [
       </span>
     </a>
     <nav class="site" aria-label="Primary">
-      {items.map(i => (
-        <a href={i.href} class={current === i.key ? 'current' : ''}>{i.label}</a>
-      ))}
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+          <path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        Menu
+      </button>
+      <div class="nav-links" id="nav-links">
+        {items.map(i => (
+          <a href={i.href} class={current === i.key ? 'current' : ''}>{i.label}</a>
+        ))}
+      </div>
       <a href="/contact/" class="btn btn-emphasis">Contact &rarr;</a>
       <button type="button" class="theme-toggle" aria-label="Toggle light or dark mode">
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
@@ -43,6 +51,19 @@ const items = [
     const next = current === 'dark' ? 'light' : 'dark';
     root.style.colorScheme = next;
     localStorage.setItem('theme', next);
+  });
+
+  const menuToggle = document.querySelector<HTMLButtonElement>('.menu-toggle')!;
+  const isMenuOpen = () => menuToggle.getAttribute('aria-expanded') === 'true';
+  const setMenuOpen = (open: boolean) => menuToggle.setAttribute('aria-expanded', String(open));
+  // Any click other than on the button closes the menu, including on its links.
+  document.addEventListener('click', event => {
+    setMenuOpen(menuToggle.contains(event.target as Node) && !isMenuOpen());
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !isMenuOpen()) return;
+    setMenuOpen(false);
+    menuToggle.focus();
   });
 </script>
 
@@ -75,6 +96,9 @@ const items = [
     margin-left: auto;
     font: 500 var(--step--1)/1 var(--body);
   }
+  /* Desktop: the wrapper has no box, so the links sit directly in the nav row. */
+  .nav-links { display: contents; }
+  .menu-toggle { display: none; }
   nav.site a:not(.btn) {
     color: var(--text);
     border: none;
@@ -94,7 +118,30 @@ const items = [
   .theme-toggle:hover { color: var(--brand); }
   @media (max-width: 640px) {
     nav.site { gap: 1rem; }
-    nav.site a:not(.btn) { display: none; }
+    .menu-toggle {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      padding: 0.7rem 0.4rem;
+      background: none; border: none; cursor: pointer;
+      font: inherit; color: var(--text);
+    }
+    .menu-toggle:hover, .menu-toggle[aria-expanded="true"] { color: var(--brand); }
+    .nav-links { display: none; }
+    .menu-toggle[aria-expanded="true"] + .nav-links {
+      display: block;
+      position: absolute; top: 100%; left: 0; right: 0;
+      max-height: 55dvh; overflow-y: auto;
+      padding: 0.25rem var(--gutter) 0.5rem;
+      background: var(--surface);
+      border-block: 1px solid var(--divider);
+    }
+    nav.site .nav-links a {
+      display: block;
+      padding: 1rem 0;
+      border: none;
+      font-size: var(--step-0);
+    }
+    nav.site .nav-links a + a { border-top: 1px solid var(--divider); }
+    nav.site .nav-links a.current { font-weight: 600; }
     .brand { gap: 0.6rem; }
     .brand img { width: 40px; height: 40px; }
     .brand .name { font-size: 1.1rem; }
