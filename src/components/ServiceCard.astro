@@ -6,7 +6,7 @@ const { service } = Astro.props;
 <article class="service">
   <h3>{service.title}</h3>
   <p>{service.body}</p>
-  <div class="outcome">{service.recently}</div>
+  {service.recently && <div class="outcome">{service.recently}</div>}
 </article>
 
 <style>

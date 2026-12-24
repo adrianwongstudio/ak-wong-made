@@ -1,7 +1,7 @@
 export type Service = {
   title: string;
   body: string;
-  recently: string;
+  recently?: string;
 };
 
 export const services: Service[] = [
@@ -13,7 +13,6 @@ export const services: Service[] = [
   {
     title: 'Small-Business Websites',
     body: "Fast, editable marketing sites for schools, studios, and service businesses. Free hosting, CMS, forms — costs the client $0/month to run.",
-    recently: 'Recently: Shaolin Hung Gar — school & lion dance troupe.',
   },
   {
     title: 'Web Apps',
