@@ -1,7 +1,7 @@
 ---
 title: Toastmasters Distinguished Status
 year: 2026
-client: Toastmasters District 21
+client: Toastmasters District 21 and District 227
 category: Data Analytics
 stack: [Python, JavaScript, GitHub Actions, GitHub Pages]
 liveUrl: https://adrianwongstudio.github.io/tm-dcp/?d=21&lang=en
@@ -14,7 +14,7 @@ teaser: >
   Toastmasters' official dashboard is hard to skim and buries what district
   leaders need. This one shows every club's progress on a single page, points
   to who needs help, and estimates the district's chance of finishing the year
-  Distinguished. Built for District 21, it now covers every Toastmasters district.
+  Distinguished. Built for Districts 21 and 227, it now covers every Toastmasters district.
 blocks:
   - chapterTitle: The problem
     image: /media/toastmasters/01-old-district-dashboard.png
