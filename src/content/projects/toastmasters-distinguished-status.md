@@ -45,6 +45,9 @@ blocks:
       hold it back.
 
 
+      I built this forecast for District 227. A forecast for each club is coming next.
+
+
       I tested the forecast against three finished years. Forecasts made at the end
       of November were right 83% of the time. The page says it's an estimate, not an
       official Toastmasters status.
