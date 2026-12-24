@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import FilterChips from '../components/FilterChips.astro';
 import Lightbox from '../components/Lightbox.astro';
 import { gallery } from '../data/gallery';
+import { categories } from '../data/categories';
 
-// Derive chips from actual gallery data.
-const uniqueServices = [...new Set(gallery.flatMap(g => g.services))].sort();
-const filterOptions = ['All', ...uniqueServices];
+// Same names and order as /work/, showing only categories that have an image.
+const usedCategories = categories.filter(c => gallery.some(g => g.services.includes(c)));
+const filterOptions = ['All', ...usedCategories];
 ---
 <Base title="Gallery — AK Wong Made" current="gallery">
   <section class="wrap" style="padding-block: calc(var(--stack) * 0.9) var(--stack);">
