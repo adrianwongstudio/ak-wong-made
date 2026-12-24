@@ -3,10 +3,10 @@ title: Toastmaster Distinguished Club Program Dashboard
 year: 2026
 client: Toastmaster District 21
 category: Data Analytics
-stack: [Astro, TypeScript, GitHub Pages]
-liveUrl: https://adrianwongstudio.github.io/d21-dcp/
-repoUrl: https://github.com/adrianwongstudio/d21-dcp
-thumb: /media/toastmasters/06-year-by-year.png
+stack: [Python, JavaScript, GitHub Actions, GitHub Pages]
+liveUrl: https://adrianwongstudio.github.io/tm-dcp/?d=21&lang=en
+repoUrl: https://github.com/adrianwongstudio/tm-dcp
+thumb: /media/toastmasters/dashboard-home.jpg
 featured: true
 hasCaseStudy: true
 order: 2
@@ -14,7 +14,7 @@ teaser: >
   Toastmasters District 21's official dashboard is hard to skim and buries the
   data leaders actually need. Rebuilt as a single-page performance dashboard
   that surfaces every club's Distinguished Club Program status at a glance,
-  updates twice a month, and exports to Excel.
+  updates every Sunday, and exports to Excel.
 blocks:
   - chapterTitle: The problem
     image: /media/toastmasters/01-old-district-dashboard.png
@@ -43,7 +43,7 @@ blocks:
       A single scannable table showing every club's progress on all ten Distinguished
       Club Program goals. Filled squares are goals achieved, outlined are still
       reachable, struck-through are windows that have closed. Sort by any column,
-      filter by division. Updates on the 1st and 15th of every month.
+      filter by division. Updates every Sunday.
 
   - image: /media/toastmasters/04-club-detail-view.png
     caption: Per-club detail — five-year trace
