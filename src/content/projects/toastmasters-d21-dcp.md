@@ -1,5 +1,5 @@
 ---
-title: Toastmaster Distinguished Club Program Dashboard
+title: Toastmasters Distinguished Status
 year: 2026
 client: Toastmaster District 21
 category: Data Analytics
