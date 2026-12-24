@@ -9,13 +9,13 @@ const featured = (await getCollection('projects', p => p.data.featured))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0))
   .slice(0, 3);
 ---
-<Base title="AK Wong Made — studio for automation, websites, and web apps" current="home">
+<Base title="AK Wong Made — web apps, analytics, and automation" current="home">
 
   <section class="hero wrap">
-    <h1>Automation, <em>websites,</em> and web apps for small businesses.</h1>
+    <h1>Web apps, <em>analytics,</em> and automation for small businesses.</h1>
     <p class="lead">
-      One-person studio. I help small teams cut manual work, launch clean marketing sites,
-      and build the internal tools they can't buy off the shelf.
+      One-person studio. I build the tools you can't buy off the shelf, turn scattered data
+      into one clear page, and automate the work nobody should be doing by hand.
     </p>
     <div class="ctas">
       <a href="/contact/" class="btn btn-primary">Book a call &rarr;</a>
@@ -25,7 +25,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
 
   <section class="services">
     <div class="wrap">
-      <h2>Three lines of work. Sharpened over years of client engagements.</h2>
+      <h2>Three ways I help small teams.</h2>
       <div class="service-grid">
         {services.map(s => <ServiceCard service={s} />)}
       </div>

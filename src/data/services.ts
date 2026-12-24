@@ -6,17 +6,18 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: 'Automation',
-    body: "Custom agents and pipelines that remove repetitive work — invoicing, triage, reporting, research. Wired into the tools you already use.",
+    title: 'Web Applications',
+    body: "Websites your team can edit, internal tools, and small products. Built to be understood, with no lock-in.",
+    recently: 'Recently: a website for Burnaby Entrepreneurs Toastmasters, with guest sign-up and a member login.',
+  },
+  {
+    title: 'Data Analytics',
+    body: "Dashboards that answer the question you actually have. One page instead of a dozen tabs, updated on a schedule.",
+    recently: 'Recently: a dashboard showing every club in Toastmasters District 21 at a glance.',
+  },
+  {
+    title: 'Workflow Automation',
+    body: "Agents and pipelines that take over repetitive work: invoicing, triage, reporting, research. Wired into the tools you already use.",
     recently: 'Recently: cut a 6-hour invoicing loop to under 4 minutes.',
-  },
-  {
-    title: 'Small-Business Websites',
-    body: "Fast, editable marketing sites for schools, studios, and service businesses. Free hosting, CMS, forms — costs the client $0/month to run.",
-  },
-  {
-    title: 'Web Apps',
-    body: "Custom internal tools and small SaaS-style products. Built to be understood — no opaque frameworks, no lock-in.",
-    recently: 'Recently: financial-planning tool for a family office.',
   },
 ];
