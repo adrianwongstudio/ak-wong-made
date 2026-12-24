@@ -11,6 +11,9 @@ const projects = defineCollection({
     category: z.enum(categories),
     stack: z.array(z.string()),
     teaser: z.string().max(400).describe('2-3 sentence problem/approach summary shown on the /portfolio/ index'),
+    problem: z.string().optional().describe('Card on /portfolio/: what was wrong or needed.'),
+    did: z.string().optional().describe('Card on /portfolio/: what was built.'),
+    result: z.string().optional().describe('Card on /portfolio/: what it does now. Only verifiable facts.'),
     blocks: z.array(z.object({
       chapterTitle: z.string().optional(),
       image:        z.string().optional(),

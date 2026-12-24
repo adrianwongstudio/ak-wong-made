@@ -37,6 +37,9 @@ content:
         description: "Pick the closest one. Shown on the project and used as a filter on /portfolio/."
       - { name: stack,        label: Stack (tags),         type: string, list: true }
       - { name: teaser,       label: Teaser,               type: text,   required: true, description: "2-3 sentence problem/approach summary. Shown on the /portfolio/ index." }
+      - { name: problem,      label: The need,             type: text,   description: "Shown on the /portfolio/ card." }
+      - { name: did,          label: What I built,         type: text,   description: "Shown on the /portfolio/ card." }
+      - { name: result,       label: What it does now,     type: text,   description: "Shown on the /portfolio/ card. Only facts you can back up." }
       - { name: liveUrl,      label: Live URL,             type: string }
       - { name: repoUrl,      label: Repo URL,             type: string }
       - { name: thumb,        label: Thumbnail,            type: image }

@@ -13,6 +13,14 @@ teaser: >
   The website for a Wednesday-evening public speaking club in Metrotown, Burnaby. Guests see
   what to expect, pick a meeting date and save a seat by email. A notice tells visitors when
   a meeting is cancelled, and members have their own login.
+problem: >
+  The record of who spoke and who took which role sat in a spreadsheet only one officer
+  could see.
+did: >
+  A public website for guests, and a member area with role sign-up and progress tracking.
+result: >
+  Guests save a seat by email. Members claim roles and check their own progress without
+  asking an officer.
 blocks:
   - chapterTitle: The problem
     body: >
