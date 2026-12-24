@@ -18,6 +18,5 @@ export const services: Service[] = [
   {
     title: 'Workflow Automation',
     body: "Agents and pipelines that take over repetitive work: invoicing, triage, reporting, research. Wired into the tools you already use.",
-    recently: 'Recently: cut a 6-hour invoicing loop to under 4 minutes.',
   },
 ];

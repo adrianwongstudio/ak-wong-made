@@ -1,0 +1,28 @@
+---
+// Email call to action shown at the end of the portfolio and each case study.
+const subject = encodeURIComponent('Project enquiry');
+---
+<section class="cta">
+  <div class="wrap row">
+    <div>
+      <h2>Need something like this?</h2>
+      <p>Tell me what's slowing you down. No pitch, no obligation.</p>
+    </div>
+    <div class="action">
+      <a href={`mailto:hi@akwongmade.com?subject=${subject}`} class="btn btn-emphasis">Email me &rarr;</a>
+      <span>hi@akwongmade.com</span>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cta { background: var(--bg-dark); color: var(--on-dark); padding: calc(var(--stack) * 0.8) 0; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+  h2 {
+    font: 700 var(--step-2)/1.05 var(--display);
+    color: var(--on-dark); letter-spacing: -0.02em; margin: 0;
+  }
+  p { color: var(--border-subtle); margin: 0.6rem 0 0; }
+  .action { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  span { color: var(--border-subtle); font-size: var(--step--1); user-select: all; }
+</style>

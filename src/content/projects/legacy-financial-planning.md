@@ -13,6 +13,13 @@ teaser: >
   Anson Hardjojo had paid for a website, but couldn't change its content or publish a blog
   post. I rebuilt it and gave him an editor, so he can update the site and post articles
   himself.
+problem: >
+  Anson had paid for a website but couldn't change its content or publish a blog post.
+did: >
+  I rebuilt the website and added a content editor.
+result: >
+  Anson updates pages and publishes posts himself. A new post appears about a minute and a
+  half after saving.
 blocks:
   - chapterTitle: The problem
     body: >

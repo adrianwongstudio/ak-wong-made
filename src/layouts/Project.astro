@@ -1,6 +1,7 @@
 ---
 import Base from './Base.astro';
 import Lightbox from '../components/Lightbox.astro';
+import ContactCta from '../components/ContactCta.astro';
 import { marked } from 'marked';
 import type { CollectionEntry } from 'astro:content';
 interface Props { project: CollectionEntry<'projects'>; }
@@ -71,6 +72,7 @@ const renderMd = (s: string) => marked.parse(s) as string;
       <a href="/portfolio/">&larr; All projects</a>
     </div>
   </article>
+  <ContactCta />
   <Lightbox />
 </Base>
 

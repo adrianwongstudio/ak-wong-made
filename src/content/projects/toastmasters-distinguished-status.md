@@ -15,6 +15,14 @@ teaser: >
   leaders need. This one shows every club's progress on a single page, points
   to who needs help, and estimates the district's chance of finishing the year
   Distinguished. Built for Districts 21 and 227, it now covers every Toastmasters district.
+problem: >
+  The official dashboard is hard to skim, and leaders had to open clubs one at a time to
+  see their scores.
+did: >
+  A dashboard with every club in a district on one page, goals sorted weakest first, and a
+  forecast for District 227.
+result: >
+  Covers all Toastmasters districts, updates every Sunday and reads in seven languages.
 blocks:
   - chapterTitle: The problem
     image: /media/toastmasters/01-old-district-dashboard.png
