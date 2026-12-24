@@ -1,7 +1,7 @@
 ---
 title: Led my first cross-team project
 year: 2020
-era: Corporate Years
+era: Startup Life
 type: milestone
 order: 4
 ---

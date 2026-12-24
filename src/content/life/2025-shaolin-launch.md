@@ -1,7 +1,7 @@
 ---
 title: Shaolin Hung Gar goes live
 year: 2025
-era: Studio Life
+era: Startup Life
 type: milestone
 order: 2
 ---
