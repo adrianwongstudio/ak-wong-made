@@ -37,45 +37,54 @@ blocks:
       [dashboards.toastmasters.org/ClubReport.aspx?id=05265003](https://dashboards.toastmasters.org/ClubReport.aspx?id=05265003)
 
   - chapterTitle: What was built
-    image: /media/toastmasters/dashboard-forecast.jpg
+    image: /media/toastmasters/dashboard-home.jpg
+    caption: Start with what you need
+    body: >
+      One page replaces the club-by-club clicking. The first screen asks what you need and takes you straight there: help a club this year, fix the weakest goal, find who is struggling or look up one club.
+
+  - image: /media/toastmasters/dashboard-forecast.jpg
     caption: District 227's goals and forecast, December 2026
     body: >
-      The first thing a leader wants to know is whether the district is on track.
-      The dashboard answers with a percentage, then names the goal most likely to
-      hold it back.
+      A district leader sees at once whether the district is on track, as a percentage, and which goal is most likely to hold it back.
 
+      I built this forecast for District 227. Tested against three finished years, forecasts made at the end of November were right 83% of the time. The page says it's an estimate, not an official Toastmasters status. A forecast for each club is coming next.
 
-      I built this forecast for District 227. A forecast for each club is coming next.
+  - chapterTitle: Knowing who to call
+    image: /media/toastmasters/dashboard-deadlines.jpg
+    caption: What closes next
+    body: >
+      Deadlines are listed with the number of clubs still short, so nobody has to remember the dates. One button downloads every club to Excel for area directors.
 
-
-      I tested the forecast against three finished years. Forecasts made at the end
-      of November were right 83% of the time. The page says it's an estimate, not an
-      official Toastmasters status.
+  - image: /media/toastmasters/dashboard-at-risk.jpg
+    caption: Clubs that need a follow-up
+    body: >
+      Clubs with missing dues, officer lists or success plans are listed by name, as are clubs under eight members. The list is ready before the call starts.
 
   - image: /media/toastmasters/dashboard-goals.jpg
     caption: Goal completion, weakest goal first
     body: >
-      Next question: where should we spend our time? Goals are sorted worst first,
-      so the top of the chart is where support helps most. Beside it, five years of
-      results show whether the district is getting stronger.
+      The weakest goal is at the top, which is where support helps most. Five years of results beside it show whether the district is getting stronger.
 
-
-      Separate lists name the clubs with missing dues, officer lists or success
-      plans. Each list downloads to Excel for follow-up.
-
-  - image: /media/toastmasters/dashboard-clubs.jpg
-    caption: Every club in the district, in one table
+  - chapterTitle: Looking up a club
+    image: /media/toastmasters/dashboard-clubs.jpg
+    caption: Every club in one table
     body: >
-      One row per club: its score, all ten goals, its membership and its trend. A
-      filled square is a goal achieved and an outlined one is still reachable.
-      Search by name or filter by division.
+      One row per club: score, all ten goals, membership and trend. Sort it, search it or filter it by division.
 
   - image: /media/toastmasters/dashboard-club-detail.jpg
-    caption: One club's record for the current year
+    caption: One club's record
     body: >
-      Select any club to see what it has finished, what's left and when each goal
-      is due. A district leader can go through it with the club on a call without
-      opening half a dozen tabs.
+      Click a club to see what it has finished, what's left and when each goal is due. A district leader can go through it with the club on a call without opening half a dozen tabs.
+
+  - image: /media/toastmasters/dashboard-climbed.jpg
+    caption: Who climbed and who slipped
+    body: >
+      Two lists compare one year with the next, so it is clear who to congratulate and who to ask what changed.
+
+  - image: /media/toastmasters/dashboard-map.jpg
+    caption: Where the clubs are
+    body: >
+      A map with filters for day, time and membership helps find the clubs that need help, and the nearest ones that could give it.
 
   - chapterTitle: From one district to all of them
     body: >

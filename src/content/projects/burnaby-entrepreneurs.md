@@ -1,5 +1,5 @@
 ---
-title: Burnaby Entrepreneurs Toastmasters
+title: Burnaby Entrepreneurs Toastmasters Club Website
 year: 2026
 client: Burnaby Entrepreneurs Toastmasters Club
 category: Web Application
