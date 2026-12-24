@@ -1,10 +1,10 @@
 ---
 interface Props {
-  current?: 'home' | 'work' | 'gallery' | 'life' | 'blog' | 'about' | 'contact';
+  current?: 'home' | 'portfolio' | 'gallery' | 'life' | 'blog' | 'about' | 'contact';
 }
 const { current } = Astro.props;
 const items = [
-  { key: 'work',    label: 'Work',    href: '/work/' },
+  { key: 'portfolio', label: 'Portfolio', href: '/portfolio/' },
   { key: 'gallery', label: 'Gallery', href: '/gallery/' },
   { key: 'life',    label: 'Life',    href: '/life/' },
   { key: 'blog',    label: 'Blog',    href: '/blog/' },

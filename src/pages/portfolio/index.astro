@@ -12,11 +12,11 @@ const allProjects = (await getCollection('projects'))
 const usedCategories = categories.filter(c => allProjects.some(p => p.data.category === c));
 const filterOptions = ['All', ...usedCategories];
 ---
-<Base title="Work — AK Wong Made" current="work">
+<Base title="Portfolio — AK Wong Made" current="portfolio">
   <section class="wrap" style="padding-block: calc(var(--stack) * 0.9) var(--stack);">
     <h1>Selected projects.</h1>
     <FilterChips options={filterOptions} />
-    <div class="rows" id="work-rows">
+    <div class="rows" id="portfolio-rows">
       {allProjects.map((p, i) => <ProjectRow project={p} index={i} />)}
     </div>
     <p class="empty" hidden>No projects match that filter yet.</p>

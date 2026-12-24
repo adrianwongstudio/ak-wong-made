@@ -19,7 +19,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
     </p>
     <div class="ctas">
       <a href="/contact/" class="btn btn-primary">Book a call &rarr;</a>
-      <a href="/work/" class="btn btn-outline">See the work</a>
+      <a href="/portfolio/" class="btn btn-outline">See the portfolio</a>
     </div>
   </section>
 
@@ -37,7 +37,7 @@ const featured = (await getCollection('projects', p => p.data.featured))
       <div>
         <h2>Selected projects.</h2>
       </div>
-      <a href="/work/">See all &rarr;</a>
+      <a href="/portfolio/">See all &rarr;</a>
     </div>
     {featured.length > 0 && (
       <div class="grid">

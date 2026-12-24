@@ -10,7 +10,7 @@ const projects = defineCollection({
     client: z.string(),
     category: z.enum(categories),
     stack: z.array(z.string()),
-    teaser: z.string().max(400).describe('2-3 sentence problem/approach summary shown on the /work/ index'),
+    teaser: z.string().max(400).describe('2-3 sentence problem/approach summary shown on the /portfolio/ index'),
     blocks: z.array(z.object({
       chapterTitle: z.string().optional(),
       image:        z.string().optional(),
