@@ -1,7 +1,7 @@
 ---
 title: First automation client
 year: 2024
-era: Studio Life
+era: Startup Life
 type: milestone
 order: 3
 ---

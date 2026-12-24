@@ -1,7 +1,7 @@
 ---
 title: First job in Vancouver
 year: 2016
-era: Corporate Years
+era: Startup Life
 type: milestone
 order: 5
 ---

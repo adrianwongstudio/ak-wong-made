@@ -42,7 +42,7 @@ const life = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     year: z.number(),
-    era: z.enum(['Studio Life', 'Corporate Years', 'University', 'Growing Up']).optional().describe('Optional. Derived from the year when empty.'),
+    era: z.enum(['Consulting Life', 'Startup Life', 'University']).optional().describe('Optional. Derived from the year when empty.'),
     type: z.enum(['milestone', 'era-marker', 'birth']).default('milestone'),
     category: z.enum(['career', 'volunteer']).default('career').describe('Which column the milestone appears in on /life/ — career on the left, volunteer on the right.'),
     image: z.string().optional().describe('Public path, e.g. /media/life/2025-shaolin.jpg. Shown under the title, above the body.'),

@@ -100,7 +100,7 @@ content:
         label: Era
         type: select
         options:
-          values: ['Studio Life', 'Corporate Years', 'University', 'Growing Up']
+          values: ['Consulting Life', 'Startup Life', 'University']
         description: "Optional. Leave empty and it is picked from the year."
 
       - name: type

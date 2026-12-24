@@ -1,7 +1,7 @@
 ---
 title: Launching AK Wong Made
 year: 2026
-era: Studio Life
+era: Consulting Life
 type: milestone
 featured: true
 blocks:
