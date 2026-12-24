@@ -45,6 +45,14 @@ const items = [
 
 <script>
   const root = document.documentElement;
+
+  // The header wraps to two rows on narrow screens, so publish its real height
+  // for anything that sticks below it.
+  const header = document.querySelector<HTMLElement>('header.site')!;
+  new ResizeObserver(() => {
+    root.style.setProperty('--header-height', `${header.offsetHeight}px`);
+  }).observe(header);
+
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
   document.querySelector('.theme-toggle')!.addEventListener('click', () => {
     const current = root.style.colorScheme || (systemDark.matches ? 'dark' : 'light');
