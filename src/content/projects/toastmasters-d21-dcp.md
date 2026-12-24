@@ -1,7 +1,7 @@
 ---
 title: Toastmasters Distinguished Status
 year: 2026
-client: Toastmaster District 21
+client: Toastmasters District 21
 category: Data Analytics
 stack: [Python, JavaScript, GitHub Actions, GitHub Pages]
 liveUrl: https://adrianwongstudio.github.io/tm-dcp/?d=21&lang=en
@@ -11,10 +11,10 @@ featured: true
 hasCaseStudy: true
 order: 2
 teaser: >
-  Toastmasters District 21's official dashboard is hard to skim and buries the
-  data leaders actually need. Rebuilt as a single-page performance dashboard
-  that surfaces every club's Distinguished Club Program status at a glance,
-  updates every Sunday, and exports to Excel.
+  Toastmasters' official dashboard is hard to skim and buries what district
+  leaders need. This one shows every club's progress on a single page, points
+  to who needs help, and estimates the district's chance of finishing the year
+  Distinguished. Built for District 21, it now covers every Toastmasters district.
 blocks:
   - chapterTitle: The problem
     image: /media/toastmasters/01-old-district-dashboard.png
@@ -37,34 +37,57 @@ blocks:
       [dashboards.toastmasters.org/ClubReport.aspx?id=05265003](https://dashboards.toastmasters.org/ClubReport.aspx?id=05265003)
 
   - chapterTitle: What was built
-    image: /media/toastmasters/03-current-year-table.png
-    caption: The current year — every club in the district
+    image: /media/toastmasters/dashboard-forecast.jpg
+    caption: District 21's goals and forecast, December 2026
     body: >
-      A single scannable table showing every club's progress on all ten Distinguished
-      Club Program goals. Filled squares are goals achieved, outlined are still
-      reachable, struck-through are windows that have closed. Sort by any column,
-      filter by division. Updates every Sunday.
+      The first thing a leader wants to know is whether the district is on track.
+      The dashboard answers with a percentage, then names the goal most likely to
+      hold it back.
 
-  - image: /media/toastmasters/04-club-detail-view.png
-    caption: Per-club detail — five-year trace
-    body: >
-      Click into any club for a five-year history of every goal, plus the current
-      year's status at a glance. District leaders can now review a club with the
-      club's leadership on a call without having to open half a dozen tabs. Also
-      exports to Excel for follow-up conversations.
 
-  - image: /media/toastmasters/05-climbed-and-slipped.png
-    caption: Clubs that climbed, clubs that slipped — year over year
-    body: >
-      Year-over-year comparison surfaces where to spend leadership energy. Clubs
-      that slipped need help — district leaders can call them, offer training, or
-      pair them with mentor clubs. Clubs that climbed need recognition and are
-      good models to point others toward.
+      I tested the forecast against three finished years. Forecasts made at the end
+      of November were right 83% of the time. The page says it's an estimate, not an
+      official Toastmasters status.
 
-  - image: /media/toastmasters/06-year-by-year.png
-    caption: Every club, year by year — five-year retrospective
+  - image: /media/toastmasters/dashboard-goals.jpg
+    caption: Goal completion, weakest goal first
     body: >
-      Five years of year-end scores per club, with a mini sparkline to spot trends
-      quickly. Search by club name or number to open up any club's full history.
-      Sorted by name, division, or trajectory.
+      Next question: where should we spend our time? Goals are sorted worst first,
+      so the top of the chart is where support helps most. Beside it, five years of
+      results show whether the district is getting stronger.
+
+
+      Separate lists name the clubs with missing dues, officer lists or success
+      plans. Each list downloads to Excel for follow-up.
+
+  - image: /media/toastmasters/dashboard-clubs.jpg
+    caption: Every club in the district, in one table
+    body: >
+      One row per club: its score, all ten goals, its membership and its trend. A
+      filled square is a goal achieved and an outlined one is still reachable.
+      Search by name or filter by division.
+
+  - image: /media/toastmasters/dashboard-club-detail.jpg
+    caption: One club's record for the current year
+    body: >
+      Select any club to see what it has finished, what's left and when each goal
+      is due. A district leader can go through it with the club on a call without
+      opening half a dozen tabs.
+
+  - chapterTitle: From one district to all of them
+    body: >
+      My first version covered District 21 only. It read one web page per club, per
+      month, per year, which came to 13,560 downloads for a single district.
+
+
+      I rebuilt it around a spreadsheet export that Toastmasters already publishes.
+      Now 972 downloads cover six years of all 162 districts: the 94 that exist
+      today and the 68 closed in the 2026–27 realignment.
+
+
+      The rebuild also fixed a mistake. The old method had counted 82 clubs in
+      District 21's 2023–24 results that belonged to other districts that year.
+
+
+      The dashboard now updates itself every Sunday and can be read in seven languages.
 ---

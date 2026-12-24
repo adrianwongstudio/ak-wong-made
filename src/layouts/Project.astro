@@ -161,6 +161,7 @@ const renderMd = (s: string) => marked.parse(s) as string;
     font-style: italic;
   }
 
+  .prose :global(a) { overflow-wrap: anywhere; } /* Long web addresses must wrap on phones */
   .prose :global(p) { line-height: 1.7; margin: 0 0 1rem; }
   .prose :global(p:last-child) { margin-bottom: 0; }
   .prose :global(ul), .prose :global(ol) { line-height: 1.7; padding-left: 1.2rem; margin: 0 0 1rem; }
