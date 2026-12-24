@@ -23,7 +23,7 @@ const external = !d.hasCaseStudy;
     )}
   </a>
   <div class="text">
-    <div class="client">Client &mdash; {d.client}</div>
+    <div class="client">{d.client}</div>
     <h2><a href={href} rel={external ? 'noopener' : undefined}>{d.title}</a></h2>
     <div class="cats">
       <a href={`/portfolio/?type=${encodeURIComponent(d.category)}`} class="cat">{d.category}</a>
