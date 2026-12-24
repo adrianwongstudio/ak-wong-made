@@ -38,11 +38,14 @@ blocks:
 
   - chapterTitle: What was built
     image: /media/toastmasters/dashboard-forecast.jpg
-    caption: District 21's goals and forecast, December 2026
+    caption: District 227's goals and forecast, December 2026
     body: >
       The first thing a leader wants to know is whether the district is on track.
       The dashboard answers with a percentage, then names the goal most likely to
       hold it back.
+
+
+      I built this forecast for District 227. A forecast for each club is coming next.
 
 
       I tested the forecast against three finished years. Forecasts made at the end
