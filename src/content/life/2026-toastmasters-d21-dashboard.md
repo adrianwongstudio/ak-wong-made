@@ -1,7 +1,7 @@
 ---
 title: Rebuilt the District 21 club dashboard
 year: 2026
-era: Consulting Life
+era: Consulting
 type: milestone
 category: volunteer
 image: /media/toastmasters/06-year-by-year.png

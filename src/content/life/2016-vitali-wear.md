@@ -1,7 +1,7 @@
 ---
 title: Vitali Wear
 year: 2016
-era: Startup Life
+era: Startups
 type: milestone
 order: 5
 ---
