@@ -44,17 +44,20 @@ const entries = await getCollection('life');
   }
 
   .eras {
-    position: sticky; top: 63px; z-index: 10;
+    position: sticky; top: var(--header-height, 89px); z-index: 10;
     background: color-mix(in srgb, var(--surface) 88%, transparent);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-top: 1px solid var(--divider);
     border-bottom: 1px solid var(--divider);
-    padding: 0.85rem 0;
     margin-bottom: var(--stack);
   }
   .eras .row {
-    display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;
+    /* One row at every width, so the bar stays short; scrolls sideways if needed. */
+    display: flex; align-items: center; gap: 0.5rem;
+    padding-block: 0.85rem;
+    overflow-x: auto;
+    white-space: nowrap;
   }
   .eras .label {
     font: 500 var(--step--1)/1 var(--mono);
@@ -63,7 +66,7 @@ const entries = await getCollection('life');
     margin-right: 0.5rem;
   }
   .chip {
-    display: inline-flex; align-items: center; gap: 0.4rem;
+    display: inline-flex; align-items: center; gap: 0.4rem; flex: none;
     padding: 0.45rem 0.85rem;
     border: 1px solid var(--line);
     border-radius: var(--radius-pill);
@@ -76,5 +79,12 @@ const entries = await getCollection('life');
     font: 500 var(--step--1)/1 var(--mono);
     color: var(--text-mute);
     letter-spacing: 0.1em;
+  }
+  @media (max-width: 860px) {
+    .eras .label { display: none; }
+  }
+  /* Phones: names only, so all the eras fit. The headings show the years. */
+  @media (max-width: 640px) {
+    .chip .yr { display: none; }
   }
 </style>
