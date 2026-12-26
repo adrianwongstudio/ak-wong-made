@@ -15,6 +15,7 @@ teaser: >
   leaders need. This one shows every club's progress on a single page, points
   to who needs help, and estimates the district's chance of finishing the year
   Distinguished. Built for Districts 21 and 227, it now covers every Toastmasters district.
+  Anyone can also pull the data through a free API.
 blocks:
   - chapterTitle: The problem
     image: /media/toastmasters/01-old-district-dashboard.png
@@ -102,4 +103,15 @@ blocks:
 
 
       The dashboard now updates itself every Sunday and can be read in seven languages.
+
+  - chapterTitle: Use the data yourself
+    image: /media/toastmasters/api-guide.jpg
+    caption: The API guide
+    body: >
+      People can make API calls to get the data behind the dashboard into a spreadsheet,
+      website or app of their own. It's free, with no key and no sign-up, and each request
+      returns a JSON file. The guide has examples in JavaScript, Python, cURL and Google Sheets.
+
+
+      [Read the API guide](https://adrianwongstudio.github.io/tm-dcp/api/)
 ---
